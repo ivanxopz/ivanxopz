@@ -14,40 +14,42 @@ Desde Chile 🇨🇱 · Automatización · IA aplicada · Creatividad · Datos
 
 Construyo herramientas para problemas reales. Me gusta experimentar, aprender y encontrar formas de hacer más con menos recursos. Este espacio reúne algunos de mis proyectos y los aprendizajes que han nacido de ellos.
 
-## 🚀 Proyectos destacados
-
-*En preparación para compartir. Las demostraciones y el código se incorporarán progresivamente.*
+## 🚀 Proyectos públicos
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🐱 Guida Desktop</h3>
-<p><b>Automatización · Proyecto estrella</b></p>
-<p>Un escritorio modular que conecta acciones, datos y extensiones del navegador para simplificar tareas repetitivas.</p>
-<p><code>Escritorio</code> <code>Extensiones</code> <code>Flujos</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🎬 Estudio de video bajo costo</h3>
+<h3>🎬 <a href="https://github.com/ivanxopz/estudio-video-bajo-costo">Estudio de video bajo costo</a></h3>
 <p><b>IA · Creación audiovisual</b></p>
 <p>Un flujo de producción para crear videos en computadores modestos, con herramientas gratuitas, manual y alternativas híbridas.</p>
 <p><code>Python</code> <code>FFmpeg</code> <code>Skills</code></p>
 </td>
+<td width="50%" valign="top">
+<h3>🚀 <a href="https://github.com/ivanxopz/roketmonster">Roketmonster</a></h3>
+<p><b>Comercio · Gestión de pedidos</b></p>
+<p>Centraliza pedidos de tiendas, correo y archivos; facilita el seguimiento, validación e impresión con ejemplos ficticios.</p>
+<p><code>Python</code> <code>Integraciones</code> <code>PDF</code></p>
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🖨️ PixMaker</h3>
+<h3>🖨️ <a href="https://github.com/ivanxopz/pixmaker">PixMaker</a></h3>
 <p><b>Impresión · Aplicación de escritorio</b></p>
 <p>Prepara diseños, adhesivos, tarjetas y etiquetas para impresión.</p>
 <p><code>Python</code> <code>PySide6</code> <code>PDF</code></p>
 </td>
 <td width="50%" valign="top">
-<h3>⚙️ Automation Minibots</h3>
+<h3>⚙️ <a href="https://github.com/ivanxopz/automation-minibots">Automation Minibots</a></h3>
 <p><b>Productividad · Windows</b></p>
 <p>Pequeñas automatizaciones para liberar tiempo y organizar archivos.</p>
 <p><code>PowerShell</code> <code>Windows</code> <code>Scripts</code></p>
 </td>
 </tr>
 </table>
+
+## 🐱 En preparación
+
+**Guida Desktop** · proyecto de automatización modular. Su presentación pública está en preparación.
 
 ## 🧪 Mi forma de construir
 
